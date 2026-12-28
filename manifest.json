@@ -1,0 +1,10 @@
+{
+  "id": "html-scroll-memory",
+  "name": "HTML Scroll Memory",
+  "version": "1.0.0",
+  "minAppVersion": "1.16.2",
+  "description": "Remember where you stopped reading in each HTML file and return there when you switch tabs or reopen it. Requires the Embed HTML plugin.",
+  "author": "PHChenGit",
+  "authorUrl": "https://github.com/PHChenGit",
+  "isDesktopOnly": true
+}
